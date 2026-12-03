@@ -26,7 +26,7 @@ Ao final deste repositório você saberá:
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/criando-skills-claude.git
+git clone https://github.com/renatosimpliciob/criando-skills-claude.git
 cd criando-skills-claude
 
 # 2. Copie o modelo para uma nova skill
